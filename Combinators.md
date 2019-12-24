@@ -33,4 +33,4 @@ const P = curry((f, g, x, y) => f(g(x), g(y)));
 We can imagine a variadic arguments version of this one.
 
 ------------------------------
-[Ref](https://gist.github.com/Avaq/1f0636ec5c8d6aed2e45)
+Study material - https://gist.github.com/Avaq/1f0636ec5c8d6aed2e45
